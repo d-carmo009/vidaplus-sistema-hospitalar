@@ -3,9 +3,9 @@ lucide.createIcons();
 
 // --- DADOS MOCKADOS (Estado do App) ---
 let agenda = [
-    {id:1, nome:'João Silva', hora:'08:00', data:'Hoje', motivo:'Dor de cabeça', status:'aguardando'},
-    {id:2, nome:'Maria Souza', hora:'08:30', data:'Hoje', motivo:'Retorno', status:'aguardando'},
-    {id:3, nome:'Pedro Paulo', hora:'09:00', data:'Hoje', motivo:'Febre', status:'finalizado'}
+    {id:1, nome:'Paulo gomes', hora:'08:00', data:'Hoje', motivo:'Dor de cabeça', status:'aguardando'},
+    {id:2, nome:'Isabel Jesus', hora:'08:30', data:'Hoje', motivo:'Retorno', status:'aguardando'},
+    {id:3, nome:'Marcelo de Lima', hora:'09:00', data:'Hoje', motivo:'Febre', status:'finalizado'}
 ];
 
 let solicitacoesServicos = [
@@ -14,12 +14,12 @@ let solicitacoesServicos = [
 
 let prontuarios = [
     {id:1, nome:'Maria Oliveira', idade:45, tipo:'O+', alergia:'Penicilina', condicao:'Hipertensão', historico:[{data:'20/11/23', medico:'Dr. Carlos', nota:'Paciente estável'}]},
-    {id:2, nome:'João Silva', idade:32, tipo:'A+', alergia:'Nenhuma', condicao:'Cefaleia', historico:[]}
+    {id:2, nome:'Paulo gomes', idade:32, tipo:'A+', alergia:'Nenhuma', condicao:'Cefaleia', historico:[]}
 ];
 
 let basePacientes = [
     {id:1, nome:'Maria Oliveira', cpf:'123.456.789-00', email:'maria@email.com', convenio:'Unimed', tel:'(11) 9999-9999', status:'Ativo'},
-    {id:2, nome:'João Silva', cpf:'987.654.321-11', email:'joao@email.com', convenio:'Particular', tel:'(11) 8888-8888', status:'Ativo'}
+    {id:2, nome:'Paulo gomes', cpf:'987.654.321-11', email:'joao@email.com', convenio:'Particular', tel:'(11) 8888-8888', status:'Ativo'}
 ];
 
 let unidadesHospitalares = [
@@ -29,7 +29,7 @@ let unidadesHospitalares = [
 
 let profissionaisRegistry = [
     {id: 1, nome: "Dr. Carlos Silva", cpf:"111.222.333-44", cargo: "Médico", reg: "CRM 12345", unidade: "Hospital Central VidaPlus", turno: "Manhã", email: "carlos@vidaplus.com", tel: "(11) 9777-1111", status: "Ativo"},
-    {id: 2, nome: "Enf. Julia Mendes", cpf:"555.666.777-88", cargo: "Enfermeira", reg: "COREN 9876", unidade: "Clínica VidaPlus Sul", turno: "Tarde", email: "julia@vidaplus.com", tel: "(11) 9777-2222", status: "Ativo"}
+    {id: 2, nome: "Enf. Julia Soares", cpf:"555.666.777-88", cargo: "Enfermeira", reg: "COREN 9876", unidade: "Clínica VidaPlus Sul", turno: "Tarde", email: "julia@vidaplus.com", tel: "(11) 9777-2222", status: "Ativo"}
 ];
 
 let estoqueData = [
@@ -1212,4 +1212,5 @@ function toggleBotaoCadastro() {
         btn.style.opacity = '0.5';
         btn.style.cursor = 'not-allowed';
     }
+
 }
