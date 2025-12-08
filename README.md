@@ -3,7 +3,7 @@
 Este projeto é um protótipo de alta fidelidade de um Sistema de Gestão Hospitalar e de Serviços de Saúde, desenvolvido com foco em Front-end. O sistema simula a administração de clínicas, hospitais e serviços de Home Care.
 
 ## 🔗 Acesse o Projeto Online
-[Clique aqui para visualizar o sistema funcionando]((https://d-carmo009.github.io/vidaplus-sistema-hospitalar/))
+[Clique aqui para visualizar o sistema funcionando](https://d-carmo009.github.io/vidaplus-sistema-hospitalar/)
 
 ## 🛠 Tecnologias Utilizadas
 * **HTML5** (Estrutura semântica e Modais)
